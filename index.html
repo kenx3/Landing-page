@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gus Dejumo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">GUS<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="image-carrousel" id="home">
+
+        <div class="image-carrousel-slides">
+
+            <div class="image-carrousel-slide active"
+                 style="background-image: url('images/carousel-github.jpg')">
+            </div>
+
+            <div class="image-carrousel-slide"
+                 style="background-image: url('images/carousel-tech-stack.jpg')">
+            </div>
+
+            <div class="image-carrousel-slide"
+                 style="background-image: url('images/carousel-code-build.jpg')">
+            </div>
+
+        </div>
+
+        <div class="image-carrousel-overlay"></div>
+
+        <div class="image-carrousel-content">
+            <div class="hero-terminal-bar" aria-hidden="true">
+                <span class="terminal-indicators"><i></i><i></i><i></i></span>
+                <span>gus@portfolio: ~/home</span>
+                <span class="terminal-status">READY</span>
+            </div>
+
+            <h3>Hello, I'm</h3>
+            <h1>Gus Dejumo</h1>
+            <h2>Computer Scientist &amp; Unity Developer</h2>
+
+            <p>
+            Passionate about computer science, game development, and creative
+            digital solutions. I explore the world of Unity, web development,
+            and UI/UX design while continuously improving my skills in
+            JavaScript, HTML, CSS, Python, and Figma. My goal is to create
+            engaging games, interactive applications, and user-friendly
+            digital experiences
+            </p>
+
+            <div class="image-carrousel-buttons">
+                <a href="#projects" class="btn">My Projects</a>
+                <a href="#contact" class="btn outline">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="image-carrousel-image">
+            <img src="./images/Gus.jpg" alt="Gus profile portrait">
+        </div>
+
+        <button class="image-carrousel-prev" id="previousImage"
+                aria-label="Previous slide">&#10094;</button>
+
+        <button class="image-carrousel-next" id="nextImage"
+                aria-label="Next slide">&#10095;</button>
+
+        <div class="image-carrousel-dots">
+
+            <button class="image-carrousel-dot active" data-slide="0"
+                    aria-label="Slide 1"></button>
+
+            <button class="image-carrousel-dot" data-slide="1"
+                    aria-label="Slide 2"></button>
+
+            <button class="image-carrousel-dot" data-slide="2"
+                    aria-label="Slide 3"></button>
+
+        </div>
+
+    </section>
+
+    <section class="section skills" id="skills">
+
+        <h2 class="section-title">My Skills</h2>
+
+        <p class="description">
+            Technologies and skills I am learning and developing.
+        </p>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <span>🎮</span>
+                <h3>Unity</h3>
+                <p>Driving &amp; Traffic Simulation</p>
+            </div>
+
+                <div class="skill-card">
+                <span>🌐</span>
+                <h3>HTML</h3>
+                <p>Web Structure &amp; Development</p>
+            </div>
+
+           <div class="skill-card">
+                <span>🎨</span>
+                <h3>CSS</h3>
+                <p>Web Styling &amp; Responsive Design</p>
+           </div>
+
+           <div class="skill-card">
+                <span>⚡</span>
+                <h3>JavaScript</h3>
+                <p>Interactive Websites &amp; Functionality</p>
+           </div>
+
+            <div class="skill-card">
+                <span>🎨</span>
+                <h3>Figma</h3>
+                <p>UI Design &amp; Wireframing</p>
+            </div>
+
+            <div class="skill-card">
+                <span>📱</span>
+                <h3>UI/UX Prototyping</h3>
+                <p>Mobile App Design &amp; Interactions</p>
+            </div>
+
+            <div class="skill-card">
+                <span>🐍</span>
+                <h3>Python</h3>
+                <p>Programming &amp; Scripting</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section projects" id="projects">
+
+        <h2 class="section-title">My Projects</h2>
+
+        <p class="description">
+            A selection of projects exploring interactive simulation
+            and thoughtful mobile app design.
+        </p>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <img src="./images/unity-driving-traffic.png"
+                     alt="Unity traffic simulation">
+
+                <div class="project-info">
+                    <h3>Unity Driving &amp; Traffic Simulation</h3>
+                    <p>
+                        A 3D driving simulation built in Unity, bringing
+                        together vehicle driving, road environments, and
+                        dynamic traffic for an interactive experience.
+                    </p>
+                    <span>Unity • C# • 3D Simulation</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="./images/circlecast-figma.png"
+                     alt="CircleCast Figma prototype">
+
+                <div class="project-info">
+                    <h3>CircleCast</h3>
+                    <p>
+                        A Figma mobile prototype for a reading and
+                        storytelling app inspired by Wattpad. It explores
+                        an engaging way to discover and enjoy stories.
+                    </p>
+                    <span>Figma • UI/UX • Mobile Prototype</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="./images/fooda-go-figma.png"
+                     alt="FoodaGo Figma prototype">
+
+                <div class="project-info">
+                    <h3>FoodaGo</h3>
+                    <p>
+                        A Figma prototype for a restaurant discovery and
+                        food-ordering app inspired by Foodpanda, with a
+                        clear flow from exploring restaurants to ordering.
+                    </p>
+                    <span>Figma • UI/UX • Mobile Prototype</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section contact" id="contact">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <p class="description">
+            Have a question or opportunity? Let's connect!
+        </p>
+
+        <form class="contact-form" id="contactForm">
+
+            <input type="text" id="name"
+                   placeholder="Your Name" required>
+
+            <input type="email" id="email"
+                   placeholder="Your Email" required>
+
+            <textarea id="message"
+                      placeholder="Your Message"
+                      rows="5" required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+
+        </form>
+    </section>
+
+    <footer>
+        <h3>GUS<span>.</span></h3>
+
+        <p>
+            © 2026 Gus Dejumo.
+            All Rights Reserved.
+        </p>
+
+        <a href="#home">Back to Top ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
