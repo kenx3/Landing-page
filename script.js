@@ -110,9 +110,6 @@ const contactForm = document.getElementById("contactForm");
 if (contactForm) {
     contactForm.addEventListener("submit", (event) => {
         event.preventDefault();
-
-        const name = document.getElementById("name").value.trim();
-        alert(`Thank you, ${name || "friend"}! Your message has been received.`);
         contactForm.reset();
     });
 }
