@@ -116,3 +116,15 @@ if (contactForm) {
         contactForm.reset();
     });
 }
+
+const skillCards = document.querySelectorAll(".skill-card");
+
+skillCards.forEach((card) => {
+    const level = card.dataset.level || "0";
+    card.style.setProperty("--skill-level", `${level}%`);
+
+    card.addEventListener("click", () => {
+        const isActive = card.classList.toggle("active");
+        card.setAttribute("aria-pressed", String(isActive));
+    });
+});
